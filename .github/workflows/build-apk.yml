@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'Hisabat_AlDhareeba_Android_Project.zip'
+      - Hisabat_AlDhareeba_Android_Project_3.zip
       - '.github/workflows/build-apk.yml'
 
 jobs:
